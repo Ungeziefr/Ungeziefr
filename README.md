@@ -1,16 +1,13 @@
-## Hi there 👋
+  <div align="center">
 
-<!--
-**Ungeziefr/Ungeziefr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  # $\color{#4FBD8D}{\textup{🌿Read Me🌿}}$
+    
 
-Here are some ideas to get you started:
+|| Leaf - Shrub - Bug || <br>
+He / They <br>
+|| 19 - c+h || <br> 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+thats about it really <br>
+
+typically drawing or playing smth if im on here <br>
+im not a coding person so thisll never look very fancy
