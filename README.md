@@ -11,11 +11,9 @@
 </p>
 
 || Leaf - Shrub - Bug || <br>
-He / They <br>
- 19 - c+h  <br> 
+He / They - 19 c&h  <br> 
 || I like Hollow Knight, Project Moon, Block Tales as three biggies || <br>
-College Student Without a Plan 
-
+College Student Without a Plan or Know in Life<br>
 thats about it really <br>
   <img src="https://media.tenor.com/M5Az1IZFDcYAAAAj/gregor-limbus-gregor-limbus-company.gif" alt="oh hell no" border="0" style="width: 100%; height; auto;">
 
