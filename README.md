@@ -21,9 +21,9 @@ thats about it really <br>
 
 
 $\color{#4FBD8D}{\textup{typically drawing or playing smth if im on here}}$
-
 $\color{#4FBD8D}{\textup{im not a coding person so thisll never look very fancy}}$
-
+<br>
+🌿
 
 #   
 
