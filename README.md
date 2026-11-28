@@ -3,17 +3,17 @@
   # $\color{#4FBD8D}{\textup{🌿Read Me🌿}}$
 
 <p align="center">
-<img src="https://i.ibb.co/Pv2hfQL5/border-L.png" width="200" align="left">
+<img src="https://i.ibb.co/TDcjk34t/border-L.png" width="200" align="left">
 </p> 
 
 <p align="center">
-<img src="https://i.ibb.co/MkKSYcNy/Border-R.png" width="200" align="right">
+<img src="https://i.ibb.co/jZ30xPLR/Border-R.png" width="200" align="right">
 </p>
 
 || Leaf - Shrub - Bug || <br>
 He / They <br>
  19 - c+h  <br> 
-|| I like Hollow Knight, Project Moon, Kirby as three biggies || <br>
+|| I like Hollow Knight, Project Moon, Block Tales as three biggies || <br>
 
 
 thats about it really <br>
@@ -22,3 +22,5 @@ thats about it really <br>
 
 typically drawing or playing smth if im on here <br>
 im not a coding person so thisll never look very fancy
+
+#   
